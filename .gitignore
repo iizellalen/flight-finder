@@ -1,0 +1,27 @@
+# Secrets: never commit these (.env.example has no values and is safe)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Personal data created by the app (saved places, journeys, caches, raw API answers)
+local_data/
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Computer / editor files
+.DS_Store
+.idea/
+.vscode/
+.claude/

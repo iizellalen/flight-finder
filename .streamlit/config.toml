@@ -1,0 +1,6 @@
+# The app has no login: only accept connections from this computer.
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

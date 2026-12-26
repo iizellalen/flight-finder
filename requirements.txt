@@ -1,0 +1,8 @@
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+# OPTIONAL: only needed to read real-time (GTFS-RT) data from transport.data.gouv.fr. The app works without it.
+# gtfs-realtime-bindings>=1.0
